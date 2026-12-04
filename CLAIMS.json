@@ -1,0 +1,271 @@
+{
+ "schema": "cain42.claim_ledger.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "A verified improvement inherited by the next search beats a cold search at equal budget.",
+   "status": "SUPPORTED_BOUNDED",
+   "evidence": [
+    "prs-pure-rsi-genesis-2026-11-29",
+    "synth-synthesized-operator-2026-11-29"
+   ],
+   "counter_evidence": [
+    "xlt-cross-lineage-transfer-2026-11-30",
+    "synth2-inheritance-budget-2026-11-29"
+   ],
+   "note": "Decision-grade for level 1 (PRS-1 +0.300/+0.313 vs frozen); the random-generalisation control is underpowered. Above a small budget a cold search reaches parity. Not compounding.",
+   "seals": {
+    "prs-pure-rsi-genesis-2026-11-29": "OMEGA-000000947",
+    "synth-synthesized-operator-2026-11-29": "OMEGA-000000949",
+    "xlt-cross-lineage-transfer-2026-11-30": "OMEGA-000001031",
+    "synth2-inheritance-budget-2026-11-29": "OMEGA-000000968"
+   }
+  },
+  {
+   "id": "C02",
+   "claim": "Transfer of the inheritance advantage across lineages / notations.",
+   "status": "NEGATIVE",
+   "evidence": [
+    "clt-cross-lineage-transfer-2026-11-30",
+    "e513-blind-grammar-transfer-2026-12-01"
+   ],
+   "counter_evidence": [
+    "e481-oel-open-ended-lineage-2026-11-30"
+   ],
+   "note": "XLT-1 measured negative; OEL-1/OEL-1R succeed only with an explicitly exchanged macro, which is content transfer, not abstraction transfer.",
+   "seals": {
+    "clt-cross-lineage-transfer-2026-11-30": "OMEGA-000001342",
+    "e513-blind-grammar-transfer-2026-12-01": "OMEGA-000001512",
+    "e481-oel-open-ended-lineage-2026-11-30": "OMEGA-000001007"
+   }
+  },
+  {
+   "id": "C03",
+   "claim": "A principled confirmation protocol finds more true improvements at a fixed budget.",
+   "status": "SUPPORTED_WITH_BOUNDARY",
+   "evidence": [
+    "csp-confirm-to-decide-contrast-2026-11-30",
+    "csp2-protocol-replication-2026-11-30",
+    "dg7-decision-grade-2026-11-30"
+   ],
+   "counter_evidence": [
+    "csp3-sesoi-boundary-2026-11-30"
+   ],
+   "note": "Replicated at delta 0.15; non-inferior at 0.25; the advantage is gone at the 0.10 SESOI boundary.",
+   "seals": {
+    "csp-confirm-to-decide-contrast-2026-11-30": "OMEGA-000001056",
+    "csp2-protocol-replication-2026-11-30": "OMEGA-000001063",
+    "dg7-decision-grade-2026-11-30": "OMEGA-000001029",
+    "csp3-sesoi-boundary-2026-11-30": "OMEGA-000001072"
+   }
+  },
+  {
+   "id": "C04",
+   "claim": "The discovery-method gain transfers to a real benchmark decision.",
+   "status": "NEGATIVE",
+   "evidence": [
+    "sia11r-real-cladder-2026-11-30"
+   ],
+   "counter_evidence": [
+    "sia13r-cv-shrinkage-2026-11-30"
+   ],
+   "note": "On real CLADDER the plain mean already picks the best configuration; added precision did not improve the decision. Shrinkage repaired the collapse but is not a lift.",
+   "seals": {
+    "sia11r-real-cladder-2026-11-30": "OMEGA-000001077",
+    "sia13r-cv-shrinkage-2026-11-30": "OMEGA-000001248"
+   }
+  },
+  {
+   "id": "C05",
+   "claim": "One governed shared memory lets a team hold content no member holds.",
+   "status": "SUPPORTED_BOUNDED",
+   "evidence": [
+    "ksr28-persistent-governed-memory-rsi-2026-12-02",
+    "e420m-division-of-labour-2026-11-27",
+    "e426-cbt-2026-11-27"
+   ],
+   "counter_evidence": [
+    "e425-ledger-2026-11-27",
+    "e424n-working-set-2026-11-27"
+   ],
+   "note": "Content and coordination dividend measured; at equal content a solo agent with the same memory matches the colony.",
+   "seals": {
+    "ksr28-persistent-governed-memory-rsi-2026-12-02": "OMEGA-000001661",
+    "e420m-division-of-labour-2026-11-27": "OMEGA-000000575",
+    "e426-cbt-2026-11-27": "OMEGA-000000591",
+    "e425-ledger-2026-11-27": "OMEGA-000000589",
+    "e424n-working-set-2026-11-27": "OMEGA-000000590"
+   }
+  },
+  {
+   "id": "C06",
+   "claim": "A colony raises the capability ceiling over a single agent at equal content.",
+   "status": "NOT_SUPPORTED",
+   "evidence": [
+    "e425-ledger-2026-11-27",
+    "e424n-working-set-2026-11-27",
+    "e426-cbt-2026-11-27"
+   ],
+   "counter_evidence": [
+    "ksr28-persistent-governed-memory-rsi-2026-12-02"
+   ],
+   "note": "Parity 3/3 at equal experience; the memory is an access-and-combination fabric, not a free multiplier.",
+   "seals": {
+    "e425-ledger-2026-11-27": "OMEGA-000000589",
+    "e424n-working-set-2026-11-27": "OMEGA-000000590",
+    "e426-cbt-2026-11-27": "OMEGA-000000591",
+    "ksr28-persistent-governed-memory-rsi-2026-12-02": "OMEGA-000001661"
+   }
+  },
+  {
+   "id": "C07",
+   "claim": "A majority of honest oracles tolerates m colluders when n > 2m, if failures are independent.",
+   "status": "SUPPORTED_BOUNDED",
+   "evidence": [
+    "e356-superorganism-name-2026-11-26",
+    "e359-quorum-law-2026-11-26",
+    "e360-quorum-law-live-2026-11-26"
+   ],
+   "counter_evidence": [
+    "e366-independence-2026-11-26",
+    "e368a-common-mode-limit-2026-11-26",
+    "e371a-common-mode-limit-2026-11-26"
+   ],
+   "note": "Holds under independent honest members; a 5% shared honest fault destroys it; E372-U shows common-mode error is unidentifiable from labels alone.",
+   "seals": {
+    "e356-superorganism-name-2026-11-26": "OMEGA-000000370",
+    "e359-quorum-law-2026-11-26": "OMEGA-000000378",
+    "e360-quorum-law-live-2026-11-26": "OMEGA-000000380",
+    "e366-independence-2026-11-26": "OMEGA-000000391",
+    "e368a-common-mode-limit-2026-11-26": "OMEGA-000000396",
+    "e371a-common-mode-limit-2026-11-26": "OMEGA-000000399"
+   }
+  },
+  {
+   "id": "C08",
+   "claim": "A signed record is evidence of authorship, not of truth.",
+   "status": "SUPPORTED_BOUNDED",
+   "evidence": [
+    "e281-byzantine-oracle-2026-11-25",
+    "e423n-auditor-quorum-2026-11-27",
+    "sib-provenance-vote-2026-11-28"
+   ],
+   "counter_evidence": [
+    "e379m-certainty-without-truth-2026-11-26",
+    "pps-poisoned-pilot-2026-11-30"
+   ],
+   "note": "Independent recomputation and a provenance-root quorum resist a liar; a persistent lie is not repairable by re-reading, and uniqueness confidence is maximal when wrong.",
+   "seals": {
+    "e281-byzantine-oracle-2026-11-25": "OMEGA-000000235",
+    "e423n-auditor-quorum-2026-11-27": "OMEGA-000000588",
+    "sib-provenance-vote-2026-11-28": "OMEGA-000000808",
+    "e379m-certainty-without-truth-2026-11-26": "OMEGA-000000428",
+    "pps-poisoned-pilot-2026-11-30": "OMEGA-000001253"
+   }
+  },
+  {
+   "id": "C09",
+   "claim": "A cheap arrival-time pilot improves streaming sparse discovery precision.",
+   "status": "SUPPORTED_BOUNDED",
+   "evidence": [
+    "sia17s-streaming-discovery-2026-11-30",
+    "sia18c-cost-aware-streaming-2026-11-30"
+   ],
+   "counter_evidence": [
+    "pps-poisoned-pilot-2026-11-30"
+   ],
+   "note": "Precision gain robust to order, cost and rate; recall does not improve; a persistent poisoned source is not repaired.",
+   "seals": {
+    "sia17s-streaming-discovery-2026-11-30": "OMEGA-000001249",
+    "sia18c-cost-aware-streaming-2026-11-30": "OMEGA-000001250",
+    "pps-poisoned-pilot-2026-11-30": "OMEGA-000001253"
+   }
+  },
+  {
+   "id": "C10",
+   "claim": "A governed memory survives host loss, partition and restart inside one administrative domain.",
+   "status": "SUPPORTED_BOUNDED",
+   "evidence": [
+    "e399r-cross-host-proof-2026-11-26",
+    "e402r-cross-host-epochs-2026-11-26",
+    "e418m-partition-recovery-2026-11-27",
+    "e421d-three-host-distributed-2026-11-27"
+   ],
+   "counter_evidence": [
+    "e421d-three-host-distributed-2026-11-27"
+   ],
+   "note": "Remote-only verification, chained epochs and recovery pass; the hosts share one administrative domain and the quorum tolerates one faulty reporter, not two colluding hosts.",
+   "seals": {
+    "e399r-cross-host-proof-2026-11-26": "OMEGA-000000464",
+    "e402r-cross-host-epochs-2026-11-26": "OMEGA-000000472",
+    "e418m-partition-recovery-2026-11-27": "OMEGA-000000567",
+    "e421d-three-host-distributed-2026-11-27": "OMEGA-000000573"
+   }
+  },
+  {
+   "id": "C11",
+   "claim": "A real model can propose inside a governed loop while a separate verifier decides.",
+   "status": "SUPPORTED_BOUNDED",
+   "evidence": [
+    "ksr23-trinity-verified-rsi-2026-12-02",
+    "ksr22-ultimate-rsi-evolution-2026-12-02",
+    "model-rsi-1-real-llm-discovery-2026-12-01"
+   ],
+   "counter_evidence": [],
+   "note": "The model is an untrusted proposer; live calls are not byte-reproducible and the tasks are constructed. KSR-26 is DENIED and is not cited.",
+   "seals": {
+    "ksr23-trinity-verified-rsi-2026-12-02": "OMEGA-000001642",
+    "ksr22-ultimate-rsi-evolution-2026-12-02": "OMEGA-000001637",
+    "model-rsi-1-real-llm-discovery-2026-12-01": "OMEGA-000001567"
+   }
+  },
+  {
+   "id": "C12",
+   "claim": "The evidence has been checked on real workloads, not only microcosms.",
+   "status": "MEASURED_NOT_A_CAPABILITY",
+   "evidence": [
+    "rwm-real-workload-2026-11-29",
+    "real-precision-repair-2026-11-29",
+    "real-memory-multi-agent-2026-11-29"
+   ],
+   "counter_evidence": [
+    "real-workload-sklearn-secret-scan-2026-11-29"
+   ],
+   "note": "Our own traffic, an installed package and our own keys; not a customer engagement, not a security audit, recall unknown.",
+   "seals": {
+    "rwm-real-workload-2026-11-29": "OMEGA-000000862",
+    "real-precision-repair-2026-11-29": "OMEGA-000000863",
+    "real-memory-multi-agent-2026-11-29": "OMEGA-000000865",
+    "real-workload-sklearn-secret-scan-2026-11-29": "OMEGA-000000854"
+   }
+  },
+  {
+   "id": "C13",
+   "claim": "AGI has been achieved.",
+   "status": "NOT_ESTABLISHED",
+   "evidence": [],
+   "counter_evidence": [],
+   "note": "No external AGI benchmark, no third-party certification, no claim.",
+   "seals": {}
+  },
+  {
+   "id": "C14",
+   "claim": "Recursive self-improvement is established.",
+   "status": "EXPERIMENTAL",
+   "evidence": [],
+   "counter_evidence": [],
+   "note": "Bounded constructed-domain results only; compounding not established; negatives published.",
+   "seals": {}
+  },
+  {
+   "id": "C15",
+   "claim": "An external reviewer has signed a result.",
+   "status": "NONE",
+   "evidence": [],
+   "counter_evidence": [],
+   "note": "0 attestations; ledger at cain-42-external-review-ledger.",
+   "seals": {}
+  }
+ ]
+}
